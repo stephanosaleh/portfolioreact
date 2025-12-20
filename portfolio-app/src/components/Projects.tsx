@@ -5,7 +5,7 @@ export default function Projects() {
             <div>
                 <h2 className="mt-28 text-center font-semibold text-2xl md:text-4xl font-merriweathersans pt-4">Projects</h2>
             </div>
-            <div className="grid grid-cols-2 gap-4 m-14 p-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 m-14 p-4">
                 <div className=" backdrop-blur-md border rounded-2xl p-4 bg-violet-900 text-white transition transform duration-700 ease-in-out  hover:scale-105 hover:bg-purple-700">
                     <h3 className="font-semibold mb-4 text-l md:text-xl">Car Dealership</h3>
                     <p>A PHP‑based dynamic website for managing car listings and user interactions.</p>

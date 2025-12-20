@@ -9,7 +9,7 @@ const Contact = () => {
             <br></br>Feel free to reach out.</p>
         </div>
 
-        <div className="grid grid-rows-3 ml-96 mr-96 space-y-4">
+        <div className="grid grid-rows-3 max-w-md mx-auto px-4 space-y-4">
         
         <a href="mailto:stephanosaleh2002@gmail.com" className=" flex items-center gap-3 border rounded-xl p-4 hover:text-white hover:bg-purple-700 hover:scale-105 transition duration-200">
           <FaEnvelope className="text-violet-900 text-l md:text-xl"></FaEnvelope>

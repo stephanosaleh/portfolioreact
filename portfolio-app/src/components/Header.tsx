@@ -1,7 +1,7 @@
 const Header = () => {
   return (
-    <header className="fixed w-full z-50 px-8">
-      <nav className="px-6 py-6 space-x-8 text-center font-inter md:text-end bg-blend-lighten/70 backdrop-blur-md border-b border-opacity-10 border-gray-400">
+    <header className="fixed inset-x-0 z-50 px-4 sm:px-8">
+      <nav className="py-6 space-x-8 text-center font-inter md:text-end bg-blend-lighten/70 backdrop-blur-md border-b border-opacity-10 border-gray-400">
         <a
           href="#home"
           className="text-gray-500 hover:underline decoration-violet-900 underline-offset-8 hover:text-gray-600"

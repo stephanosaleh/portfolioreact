@@ -18,6 +18,15 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+::selection {
+  background-color: #7c3aed; /* violet-600 */
+  color: white;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
 a {
   font-weight: 500;
   color: #646cff;
